@@ -5,7 +5,7 @@
 [![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)](https://www.blender.org/)
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 
-[О проекте](#о-проекте) · [Геймплей](#основной-геймплей) · [Теория игр](#теория-игр) · [Стек](#технологический-стек) · [Запуск](#установка-и-запуск) · [Roadmap](#roadmap)
+[О проекте](#о-проекте) · [Геймплей](#основной-геймплей) · [Теория игр](#теория-игр) · [Стек](#технологический-стек)
 
 ---
 
