@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 75d6ba74dafe25c408c2f97b65184aeb
+guid: df24b5b485c362a41a521d6a69824f67
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
@@ -296,7 +296,7 @@ ModelImporter:
     legStretch: 0.05
     feetSpacing: 0
     globalScale: 1
-    rootMotionBoneName: Armature
+    rootMotionBoneName: 
     hasTranslationDoF: 0
     hasExtraRoot: 0
     skeletonHasParents: 1
@@ -304,7 +304,7 @@ ModelImporter:
   autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 2
   humanoidOversampling: 1
-  avatarSetup: 1
+  avatarSetup: 0
   addHumanoidExtraRootOnlyWhenUsingAvatar: 1
   importBlendShapeDeformPercent: 1
   remapMaterialsIfMaterialImportModeIsNone: 0
